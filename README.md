@@ -117,10 +117,11 @@ Built on **OSEDiff** (Wu et al.) and Stable Diffusion 2.1. Quantization design d
 ---
 
 ## Contributors
-Eman Tanveer Ahmad
-Ume Habiba
 
+- [Eman Tanveer](https://github.com/Eman-Tanveer)
+- [Ume Habiba](https://github.com/umehabiba6818-bit)
 
+----
 ## License
 
 For academic / research use. Respect the licenses of OSEDiff, Stable Diffusion, and RAM.
